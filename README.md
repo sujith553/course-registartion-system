@@ -2,7 +2,8 @@
 
 An independent Java 21 / Spring Boot implementation of the three-screen workflow from the [CONQUER VICTORY tutorial](https://www.youtube.com/watch?v=gBpy3UqFuok). No creator source files are bundled. It uses Spring JDBC and H2 rather than JPA/MySQL. The demo accepts only fictional student aliases, stores no emails, and clears registrations on restart.
 
-## Loca
+## Local
+
 With Java 21 and Maven 3.9+, run `mvn spring-boot:run` and open http://localhost:8080. Choose a sample student and a course, register, then confirm it appears under Enrolled Students. Repeating that registration should show a duplicate message.
 
 ## Deploy
