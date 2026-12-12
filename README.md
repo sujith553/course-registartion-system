@@ -1,7 +1,5 @@
 # Course Registration System
 
-A Java 21 and Spring Boot project for browsing courses, registering a student, and viewing enrollments. It’s an independent implementation inspired by the [CONQUER VICTORY tutorial](https://www.youtube.com/watch?v=gBpy3UqFuok).
-
 ## Features
 
 - **Register a Course:** Choose a sample student and a course, then submit the registration.
